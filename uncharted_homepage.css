@@ -1,9 +1,37 @@
 h1 {
     color:chocolate;
-    font-family:lobster2
+    font-family:"lobster two", monospace;
 }
 
-h2 {
-    color:darkred
+.main {
+    color:darkred;
 }
 
+p {
+    color:dimgray;
+    font-family:courier;
+}
+
+.header {
+    color:crimson;
+}
+
+hr {
+    color:blue;
+}
+
+body {
+    background-color:lightblue;
+}
+
+.rows {
+    color:darkblue;
+}
+
+#source {
+    color:brown;
+}
+
+.sources {
+    color:orangered;
+}
