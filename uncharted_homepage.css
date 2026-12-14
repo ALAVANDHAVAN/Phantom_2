@@ -1,10 +1,10 @@
 h1 {
-    color:chocolate;
+    color:darkkhaki;
     font-family:"lobster two", monospace;
 }
 
 .main {
-    color:darkred;
+    color:lightyellow;
 }
 
 p {
@@ -13,25 +13,36 @@ p {
 }
 
 .header {
-    color:crimson;
+    color:lightgoldenrodyellow;
+    text-align:center;
 }
 
 hr {
-    color:blue;
+    color:lightpink;
 }
 
 body {
-    background-color:lightblue;
+    background-color:black;
 }
 
 .rows {
-    color:darkblue;
+    color:lightcyan;
+    text-align:center;
 }
 
 #source {
-    color:brown;
+    color:azure;
 }
 
 .sources {
-    color:orangered;
+    color:lightslategray;
+}
+
+h6 {
+    color:wheat;
+}
+
+
+h3 {
+    color:lightgoldenrodyellow;
 }
