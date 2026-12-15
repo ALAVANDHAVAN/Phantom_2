@@ -16,17 +16,13 @@ To run this website locally, you should just click the demo link, which would ta
 
 ### Screenshots of Glimpses of My Code
 
-<img width="150" alt="UNCHARTED_1" src="blob:chrome-untrusted://media-app/
-cb61ffdc-9170-4738-ad9a-18b5bf80864e">
+<img width="150" alt="UNCHARTED_1" src="blob:chrome-untrusted://media-app/cb61ffdc-9170-4738-ad9a-18b5bf80864e">
 
-<img width="150" alt="UNCHARTED_2" src="blob:chrome-untrusted://media-app/
-fc61e8bd-4688-4214-b158-4d194bedf630">
+<img width="150" alt="UNCHARTED_2" src="blob:chrome-untrusted://media-app/fc61e8bd-4688-4214-b158-4d194bedf630">
 
-<img width="150" alt="UNCHARTED_3" src="blob:chrome-untrusted://media-app/
-0f7603fb-ead2-4c89-b12d-182b9921883e">
+<img width="150" alt="UNCHARTED_3" src="blob:chrome-untrusted://media-app/0f7603fb-ead2-4c89-b12d-182b9921883e">
 
-<img width="150" alt="UNCHARTED_4" src="blob:chrome-untrusted://media-app/
-74572c4a-f5ad-46af-94c6-e456d36f1c98">
+<img width="150" alt="UNCHARTED_4" src="blob:chrome-untrusted://media-app/74572c4a-f5ad-46af-94c6-e456d36f1c98">
 
 ### What I Learned
 
